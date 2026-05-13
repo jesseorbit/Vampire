@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#000" flood-opacity="0.1" />
+    </filter>
+    <linearGradient id="evoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD93D" />
+      <stop offset="100%" stop-color="#FF922B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Dimmed bg -->
+  <rect width="390" height="844" fill="#000" opacity="0.5" />
+
+  <!-- LEVEL UP title -->
+  <text x="195" y="180" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="32" font-weight="bold" fill="#FFFFFF">LEVEL UP!</text>
+  <text x="195" y="210" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" fill="#C8D6E5">Choose an upgrade</text>
+
+  <!-- Card 1: Normal weapon upgrade -->
+  <g transform="translate(35, 240)" filter="url(#shadow)">
+    <rect width="320" height="110" rx="18" fill="#FFFFFF" />
+    <rect width="320" height="110" rx="18" fill="none" stroke="#E0E6EF" stroke-width="1.5" />
+
+    <!-- Icon -->
+    <text x="35" y="62" text-anchor="middle" font-size="36">🔵</text>
+
+    <!-- Badge -->
+    <rect x="255" y="10" width="48" height="22" rx="11" fill="#F0F4FF" />
+    <text x="279" y="25" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" font-weight="bold" fill="#5B9CF6">Lv.3</text>
+
+    <!-- Text -->
+    <text x="68" y="42" font-family="-apple-system, sans-serif" font-size="17" font-weight="bold" fill="#2D3436">Energy Bolt</text>
+    <text x="68" y="65" font-family="-apple-system, sans-serif" font-size="13" fill="#8B95A1">+1 projectile</text>
+
+    <!-- Level dots -->
+    <g transform="translate(68, 80)">
+      <circle cx="0" cy="0" r="3.5" fill="#5B9CF6" />
+      <circle cx="12" cy="0" r="3.5" fill="#5B9CF6" />
+      <circle cx="24" cy="0" r="3.5" fill="#5B9CF6" stroke="#5B9CF6" stroke-width="1.5" />
+      <circle cx="36" cy="0" r="3.5" fill="#E0E6EF" />
+      <circle cx="48" cy="0" r="3.5" fill="#E0E6EF" />
+    </g>
+  </g>
+
+  <!-- Card 2: New weapon -->
+  <g transform="translate(35, 375)" filter="url(#shadow)">
+    <rect width="320" height="110" rx="18" fill="#FFFFFF" />
+    <rect width="320" height="110" rx="18" fill="none" stroke="#E0E6EF" stroke-width="1.5" />
+
+    <!-- Icon -->
+    <text x="35" y="62" text-anchor="middle" font-size="36">⚡</text>
+
+    <!-- Badge -->
+    <rect x="252" y="10" width="52" height="22" rx="11" fill="#E3F2FD" />
+    <text x="278" y="25" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" font-weight="bold" fill="#1976D2">NEW</text>
+
+    <!-- Text -->
+    <text x="68" y="42" font-family="-apple-system, sans-serif" font-size="17" font-weight="bold" fill="#2D3436">Chain Lightning</text>
+    <text x="68" y="65" font-family="-apple-system, sans-serif" font-size="13" fill="#8B95A1">Chain to 2 enemies</text>
+
+    <!-- Level dots -->
+    <g transform="translate(68, 80)">
+      <circle cx="0" cy="0" r="3.5" fill="#FFD93D" stroke="#FFD93D" stroke-width="1.5" />
+      <circle cx="12" cy="0" r="3.5" fill="#E0E6EF" />
+      <circle cx="24" cy="0" r="3.5" fill="#E0E6EF" />
+      <circle cx="36" cy="0" r="3.5" fill="#E0E6EF" />
+      <circle cx="48" cy="0" r="3.5" fill="#E0E6EF" />
+    </g>
+  </g>
+
+  <!-- Card 3: EVOLUTION (golden border) -->
+  <g transform="translate(35, 510)" filter="url(#shadow)">
+    <rect width="320" height="110" rx="18" fill="#FFFDF0" />
+    <rect width="320" height="110" rx="18" fill="none" stroke="url(#evoGrad)" stroke-width="2.5" />
+
+    <!-- Sparkle decorations -->
+    <text x="15" y="20" font-size="10" opacity="0.4">&#10022;</text>
+    <text x="305" y="100" font-size="12" opacity="0.4">&#10022;</text>
+
+    <!-- Icon -->
+    <text x="35" y="62" text-anchor="middle" font-size="36">🌟</text>
+
+    <!-- Badge -->
+    <rect x="248" y="10" width="56" height="22" rx="11" fill="#FFF3BF" />
+    <text x="276" y="25" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" font-weight="bold" fill="#FF922B">EVO</text>
+
+    <!-- Text -->
+    <text x="68" y="42" font-family="-apple-system, sans-serif" font-size="17" font-weight="bold" fill="#2D3436">Plasma Cannon</text>
+    <text x="68" y="65" font-family="-apple-system, sans-serif" font-size="13" fill="#FF922B">Giant piercing plasma shots</text>
+
+    <!-- Full level dots -->
+    <g transform="translate(68, 80)">
+      <circle cx="0" cy="0" r="3.5" fill="#FFD93D" />
+      <circle cx="12" cy="0" r="3.5" fill="#FFD93D" />
+      <circle cx="24" cy="0" r="3.5" fill="#FFD93D" />
+      <circle cx="36" cy="0" r="3.5" fill="#FFD93D" />
+      <circle cx="48" cy="0" r="3.5" fill="#FFD93D" />
+      <text x="62" y="4" font-family="-apple-system, sans-serif" font-size="10" fill="#FF922B">MAX</text>
+    </g>
+  </g>
+</svg>

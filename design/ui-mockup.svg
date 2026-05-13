@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+  <defs>
+    <linearGradient id="xpGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6B9D" />
+      <stop offset="100%" stop-color="#FFB347" />
+    </linearGradient>
+    <linearGradient id="cardGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0F4FF" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.08" />
+    </filter>
+    <style>
+      .bg { fill: #EEF2FF; }
+      .dot { fill: #C8D6E5; opacity: 0.3; }
+      .hud-text { font-family: -apple-system, sans-serif; font-weight: bold; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect class="bg" width="390" height="844" />
+
+  <!-- Dot pattern -->
+  <g>
+    <circle class="dot" cx="50" cy="200" r="1.5" />
+    <circle class="dot" cx="100" cy="200" r="1.5" />
+    <circle class="dot" cx="150" cy="200" r="1.5" />
+    <circle class="dot" cx="200" cy="200" r="1.5" />
+    <circle class="dot" cx="250" cy="200" r="1.5" />
+    <circle class="dot" cx="300" cy="200" r="1.5" />
+    <circle class="dot" cx="350" cy="200" r="1.5" />
+    <circle class="dot" cx="50" cy="250" r="1.5" />
+    <circle class="dot" cx="100" cy="250" r="1.5" />
+    <circle class="dot" cx="150" cy="250" r="1.5" />
+    <circle class="dot" cx="200" cy="250" r="1.5" />
+    <circle class="dot" cx="250" cy="250" r="1.5" />
+    <circle class="dot" cx="300" cy="250" r="1.5" />
+    <circle class="dot" cx="350" cy="250" r="1.5" />
+  </g>
+
+  <!-- ===== HUD TOP ===== -->
+  <!-- XP Bar -->
+  <rect x="0" y="0" width="390" height="8" fill="#E8E0EF" />
+  <rect x="0" y="0" width="250" height="8" fill="url(#xpGrad)" rx="0" />
+
+  <!-- Timer -->
+  <text x="195" y="38" text-anchor="middle" class="hud-text" font-size="20" fill="#2D3436">03:42</text>
+
+  <!-- Level -->
+  <text x="20" y="38" class="hud-text" font-size="16" fill="#5B9CF6">Lv.12</text>
+
+  <!-- Kills -->
+  <text x="370" y="38" text-anchor="end" font-family="-apple-system, sans-serif" font-size="14" fill="#8B95A1">156 kills</text>
+
+  <!-- HP Bar -->
+  <rect x="135" y="50" width="120" height="8" rx="4" fill="#3D4550" />
+  <rect x="135" y="50" width="84" height="8" rx="4" fill="#69F0AE" />
+
+  <!-- Weapon icons row -->
+  <g transform="translate(15, 68)">
+    <rect x="0" y="0" width="32" height="20" rx="6" fill="#F0F4FF" stroke="#E0E6EF" stroke-width="1" />
+    <text x="16" y="14" text-anchor="middle" font-size="12">🔵3</text>
+    <rect x="38" y="0" width="32" height="20" rx="6" fill="#F0F4FF" stroke="#E0E6EF" stroke-width="1" />
+    <text x="54" y="14" text-anchor="middle" font-size="12">🛡2</text>
+    <rect x="76" y="0" width="32" height="20" rx="6" fill="#FFF9DB" stroke="#FFD93D" stroke-width="1" />
+    <text x="92" y="14" text-anchor="middle" font-size="12">⚡5</text>
+  </g>
+
+  <!-- ===== GAME AREA ===== -->
+
+  <!-- Some enemies scattered -->
+  <!-- Basic enemy -->
+  <circle cx="310" cy="250" r="16" fill="#FF8A8A" stroke="#E66767" stroke-width="1.5" />
+  <circle cx="310" cy="247" r="7" fill="#FFF" />
+  <circle cx="311" cy="247" r="4" fill="#2D3436" />
+
+  <!-- Fast enemy -->
+  <polygon points="85,340 105,370 65,370" fill="#FFB347" stroke="#DD8822" stroke-width="1.5" />
+
+  <!-- Tank enemy -->
+  <rect x="280" y="380" width="30" height="30" rx="5" fill="#B69AE8" stroke="#8866CC" stroke-width="1.5" />
+
+  <!-- Player cat (center) -->
+  <g transform="translate(195, 420)">
+    <!-- Helmet glow -->
+    <circle cx="0" cy="0" r="24" fill="#5B9CF6" opacity="0.1" />
+    <!-- Ears -->
+    <polygon points="-14,-12 -8,-24 -2,-12" fill="#FFF" stroke="#2D3436" stroke-width="1.5" />
+    <polygon points="-12,-12 -8,-20 -4,-12" fill="#FFB8C6" />
+    <polygon points="14,-12 8,-24 2,-12" fill="#FFF" stroke="#2D3436" stroke-width="1.5" />
+    <polygon points="12,-12 8,-20 4,-12" fill="#FFB8C6" />
+    <!-- Body -->
+    <circle cx="0" cy="2" r="16" fill="#FFFFFF" stroke="#2D3436" stroke-width="2" />
+    <!-- Eyes -->
+    <ellipse cx="-5" cy="-2" rx="3" ry="3.5" fill="#2D3436" />
+    <ellipse cx="5" cy="-2" rx="3" ry="3.5" fill="#2D3436" />
+    <circle cx="-3.5" cy="-3.5" r="1.5" fill="#FFF" />
+    <circle cx="6.5" cy="-3.5" r="1.5" fill="#FFF" />
+    <!-- Nose -->
+    <ellipse cx="0" cy="4" rx="2" ry="1.5" fill="#FF8A9E" />
+    <!-- Mouth -->
+    <path d="M-3,6.5 Q0,9.5 0,6.5 Q0,9.5 3,6.5" fill="none" stroke="#2D3436" stroke-width="1" />
+    <!-- Cheeks -->
+    <ellipse cx="-11" cy="5" rx="4" ry="3" fill="#FFB8C6" opacity="0.4" />
+    <ellipse cx="11" cy="5" rx="4" ry="3" fill="#FFB8C6" opacity="0.4" />
+  </g>
+
+  <!-- Bullets flying -->
+  <circle cx="220" cy="380" r="4" fill="#5B9CF6" />
+  <circle cx="218" cy="382" r="1.5" fill="#FFF" opacity="0.6" />
+  <circle cx="240" cy="360" r="4" fill="#5B9CF6" />
+  <circle cx="195" cy="370" r="4" fill="#5B9CF6" />
+
+  <!-- XP gems -->
+  <polygon points="150,450 155,445 160,450 155,455" fill="#FF6B9D" />
+  <polygon points="230,480 235,472 240,480 235,488" fill="#FFD93D" />
+  <circle cx="170" cy="490" r="5" fill="#FFD93D" stroke="#FFAA00" stroke-width="1" />
+
+  <!-- Shield orbs around player -->
+  <circle cx="170" cy="415" r="6" fill="#69F0AE" opacity="0.7" />
+  <circle cx="215" cy="445" r="6" fill="#69F0AE" opacity="0.7" />
+  <circle cx="220" cy="400" r="6" fill="#69F0AE" opacity="0.7" />
+
+  <!-- ===== JOYSTICK ===== -->
+  <circle cx="100" cy="700" r="55" fill="#000" opacity="0.08" stroke="#5B9CF6" stroke-width="1.5" opacity="0.2" />
+  <circle cx="115" cy="690" r="22" fill="#5B9CF6" opacity="0.3" />
+
+  <!-- ===== LEVEL UP OVERLAY (lower half mockup) ===== -->
+  <!--
+  <rect x="0" y="0" width="390" height="844" fill="#000" opacity="0.5" />
+  -->
+</svg>
